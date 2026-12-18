@@ -1,0 +1,6 @@
+{
+  "name": "Antilost",
+  "description": "Local visual navigation, verified landmark drop-offs, and fair transport fare guide for Kwara and Oyo towns in Nigeria — built offline-first.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
